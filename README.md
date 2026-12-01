@@ -1,5 +1,5 @@
-# coffee_club
-
+# coffee_club app
+ 
 A new Flutter Coffee club project.
 
 ## Getting Started
